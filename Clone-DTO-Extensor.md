@@ -2,7 +2,7 @@ Muchas veces queremos clonar instancias de objetos con información, ya sean Vie
 
 #Serialización y deserialización de DTO´s utilizando la librería NewtonJsoft
 
-Con algo tan básico como la serialización y la deserialización podemos clonar o convertir objetos, en este ejemplo se utiliza para ello la librería NewtownJsoft.
+Con algo tan básico como la serialización y la deserialización podemos clonar o convertir objetos, en este ejemplo se utiliza para ello la librería NewtonJsoft.
 
 #Clonando DTO´s
 
