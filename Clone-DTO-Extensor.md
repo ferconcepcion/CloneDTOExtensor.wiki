@@ -1,8 +1,8 @@
 Muchas veces queremos clonar instancias de objetos con información, ya sean ViewModels o cualquier tipo de DTO. El objetivo de clonar una instancia de objeto es poder trabajar sobre él sin que se modifique el original. A menudo una cosa a priori tan sencilla puede ser un quebradero de cabeza. Con esta herramienta tan sencilla se pueden clonar o convertir instancias de objetos de forma rápida y eficaz
 
-#Serialización y deserialización de DTO´s utilizando la librería NewtonJsoft
+#Serialización y deserialización de DTO´s utilizando la librería NewtonSoft
 
-Con algo tan básico como la serialización y la deserialización podemos clonar o convertir objetos, en este ejemplo se utiliza para ello la librería NewtonJsoft.
+Con algo tan básico como la serialización y la deserialización podemos clonar o convertir objetos, en este ejemplo se utiliza para ello la librería NewtonSoft.
 
 #Clonando DTO´s
 
