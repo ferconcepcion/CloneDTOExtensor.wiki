@@ -4,6 +4,8 @@ Muchas veces queremos clonar instancias de objetos con información, ya sean Vie
 
 Con algo tan básico como la serialización y la deserialización podemos clonar o convertir objetos, en este ejemplo se utiliza para ello la librería NewtonSoft.
 
+![](http://www.fconcepcion.com/img/Clone/icono.png)
+
 #Clonando DTO´s
 
 Esta clase permite clonar DTO´s con funciones extensoras sin necesidad de hacer una copia parámetro a parámetro, obviamente no se copiarán atributos privados, pero sí contenidos de listas, diccionarios o estructuras internas.
