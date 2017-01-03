@@ -29,13 +29,17 @@ Una vez importado el código anterior, al ser métodos extensores, se pueden uti
 Se muestran a continuación ejemplos de código de clonado y conversión de los DTO´s utilizados en el proyecto.
 
 Código de DTO´s de ejemplo:
+
 ![](http://www.fconcepcion.com/img/Clone/dtosExample.jpg)
 
 Código de ejemplo de clonado:
+
 ![](http://www.fconcepcion.com/img/Clone/cloneExample.jpg)
 
 Código de ejemplo de conversión:
+
 ![](http://www.fconcepcion.com/img/Clone/convertExample.jpg)
 
-Resultados esperados
+Resultados esperados:
+
 ![](http://www.fconcepcion.com/img/Clone/consoleExample.jpg)
